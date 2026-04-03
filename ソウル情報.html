@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ソウル完全攻略ガイド｜グルメ・美容・ショッピング・観光</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;
+  --bg-warm:#faf8f5;
+  --bg-section:#f4f1ed;
+  --text:#1a1520;
+  --text2:#5a5570;
+  --text3:#9994b0;
+  --red:#ff4b6e;
+  --pink:#ff6b9d;
+  --orange:#ff7c2a;
+  --gold:#f59e0b;
+  --yellow:#fbbf24;
+  --green:#10b981;
+  --teal:#06b6d4;
+  --blue:#3b82f6;
+  --purple:#8b5cf6;
+  --indigo:#6366f1;
+  --shadow-xs:0 1px 4px rgba(0,0,0,0.06);
+  --shadow-sm:0 4px 12px rgba(0,0,0,0.08);
+  --shadow:0 8px 32px rgba(0,0,0,0.1);
+  --shadow-lg:0 20px 60px rgba(0,0,0,0.14);
+  --r:14px;--r-lg:20px;--r-xl:28px;--r-2xl:36px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,'Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif;font-size:16px;line-height:1.75;overflow-x:hidden}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:#f1f1f1}
+::-webkit-scrollbar-thumb{background:#ccc;border-radius:3px}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+
+/* ─── HERO ─── */
+.hero{
+  position:relative;min-height:100vh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:80px 24px 60px;overflow:hidden;
+}
+.hero-bg-layer{
+  position:absolute;inset:0;z-index:0;
+  background:linear-gradient(135deg,#ff6b9d 0%,#ff7c2a 30%,#fbbf24 60%,#ff4b6e 100%);
+}
+.hero-circles{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.hero-circles span{
+  position:absolute;border-radius:50%;opacity:0.15;
+  background:#fff;animation:floatCircle 8s ease-in-out infinite;
+}
+.hero-circles span:nth-child(1){width:400px;height:400px;top:-100px;right:-80px;animation-delay:0s}
+.hero-circles span:nth-child(2){width:250px;height:250px;bottom:60px;left:-60px;animation-delay:2s}
+.hero-circles span:nth-child(3){width:180px;height:180px;top:40%;right:15%;animation-delay:4s}
+.hero-circles span:nth-child(4){width:120px;height:120px;top:20%;left:20%;animation-delay:6s}
+@keyframes floatCircle{
+  0%,100%{transform:translateY(0) scale(1)}
+  50%{transform:translateY(-20px) scale(1.05)}
+}
+.hero-content{position:relative;z-index:2;color:#fff;max-width:800px}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,0.22);backdrop-filter:blur(12px);
+  border:1.5px solid rgba(255,255,255,0.4);border-radius:100px;
+  padding:8px 20px;font-size:13px;font-weight:600;letter-spacing:0.5px;
+  margin-bottom:28px;color:rgba(255,255,255,0.95);
+  animation:fadeSlideUp 0.8s ease 0.2s both;
+}
+.hero-main{
+  font-family:'Noto Serif JP',serif;
+  font-size:clamp(36px,8vw,88px);
+  font-weight:900;line-height:1.05;letter-spacing:-2px;
+  margin-bottom:16px;
+  animation:fadeSlideUp 0.8s ease 0.4s both;
+}
+.hero-main .accent{
+  display:block;font-size:0.55em;font-weight:700;letter-spacing:2px;
+  font-family:-apple-system,sans-serif;margin-bottom:6px;
+  opacity:0.85;text-transform:uppercase;
+}
+.hero-sub{
+  font-size:clamp(16px,2.5vw,22px);font-weight:400;
+  opacity:0.9;margin-bottom:48px;line-height:1.5;
+  animation:fadeSlideUp 0.8s ease 0.6s both;
+}
+.hero-chips{
+  display:flex;gap:10px;flex-wrap:wrap;justify-content:center;
+  animation:fadeSlideUp 0.8s ease 0.8s both;
+  margin-bottom:48px;
+}
+.hero-chip{
+  background:rgba(255,255,255,0.2);border:1.5px solid rgba(255,255,255,0.4);
+  backdrop-filter:blur(8px);border-radius:100px;
+  padding:9px 20px;font-size:14px;font-weight:600;color:#fff;
+  transition:all 0.3s;cursor:default;
+}
+.hero-chip:hover{background:rgba(255,255,255,0.35)}
+.hero-scroll-hint{
+  animation:fadeSlideUp 0.8s ease 1s both;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  color:rgba(255,255,255,0.7);font-size:11px;letter-spacing:2px;
+}
+.bounce-arrow{animation:bounceDown 1.5s ease-in-out infinite;font-size:20px}
+@keyframes bounceDown{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+@keyframes fadeSlideUp{
+  from{opacity:0;transform:translateY(30px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* ─── STICKY NAV ─── */
+.nav{
+  position:sticky;top:0;z-index:999;
+  background:rgba(255,255,255,0.92);backdrop-filter:blur(20px) saturate(180%);
+  border-bottom:1px solid rgba(0,0,0,0.07);
+  padding:10px 20px;
+}
+.nav-inner{
+  max-width:900px;margin:0 auto;
+  display:flex;gap:6px;align-items:center;overflow-x:auto;
+  scrollbar-width:none;
+}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav-btn{
+  flex-shrink:0;background:none;border:1.5px solid transparent;
+  border-radius:100px;padding:8px 18px;
+  font-size:13px;font-weight:600;color:var(--text2);
+  cursor:pointer;transition:all 0.25s;font-family:inherit;
+  white-space:nowrap;
+}
+.nav-btn:hover{background:#f4f1ed;color:var(--text);border-color:#e8e4e0}
+.nav-btn.active{background:var(--text);color:#fff;border-color:var(--text)}
+
+/* ─── SECTION BASE ─── */
+.section{padding:90px 24px;max-width:1180px;margin:0 auto}
+.section-alt{background:var(--bg-warm)}
+.section-alt .section{background:transparent}
+.sh{margin-bottom:56px;text-align:center}
+.sh-tag{
+  display:inline-flex;align-items:center;gap:6px;
+  border-radius:100px;padding:6px 16px;font-size:12px;font-weight:700;
+  letter-spacing:1px;text-transform:uppercase;margin-bottom:14px;
+}
+.sh-title{
+  font-family:'Noto Serif JP',serif;
+  font-size:clamp(28px,5vw,48px);font-weight:900;
+  line-height:1.15;margin-bottom:12px;letter-spacing:-0.5px;
+}
+.sh-desc{color:var(--text2);font-size:17px;max-width:580px;margin:0 auto;line-height:1.7}
+
+/* ─── CARD BASE ─── */
+.card{
+  background:#fff;border-radius:var(--r-xl);
+  box-shadow:var(--shadow-sm);overflow:hidden;
+  border:1.5px solid rgba(0,0,0,0.06);
+  transition:all 0.35s cubic-bezier(0.34,1.56,0.64,1);
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:rgba(0,0,0,0.1)}
+
+/* ─── IMAGE CONTAINERS ─── */
+.img-wrap{position:relative;overflow:hidden}
+.img-wrap img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform 0.6s ease;
+}
+.card:hover .img-wrap img{transform:scale(1.06)}
+.img-fallback{
+  width:100%;height:100%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:8px;font-size:64px;
+}
+.img-fallback-label{font-size:13px;font-weight:600;color:rgba(255,255,255,0.85);letter-spacing:0.5px}
+
+/* ─── GRID ─── */
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .section{padding:60px 16px}
+  .sh{margin-bottom:36px}
+  .sh-title{letter-spacing:-0.3px}
+  .card-horizontal{grid-template-columns:1fr !important}
+  .card-horizontal .img-wrap{height:200px !important;min-height:unset !important}
+  .highlight{grid-template-columns:1fr !important;padding:24px !important}
+  .highlight img{height:220px !important}
+  .highlight .img-fallback{height:220px !important}
+  .nav{padding:8px 12px}
+  .nav-btn{padding:7px 14px;font-size:12px}
+  .price-compare-wrap{flex-direction:column !important;gap:12px !important}
+  .price-compare-wrap>div{width:100% !important}
+  .plan-box{padding:20px}
+  .ib{padding:20px}
+  table{font-size:13px}
+  th{padding:10px 12px;font-size:11px}
+  td{padding:12px}
+  .tip{padding:14px 16px}
+  .pr{font-size:13px}
+}
+
+/* ─── BADGES/TAGS ─── */
+.tag{
+  display:inline-flex;align-items:center;gap:5px;
+  border-radius:8px;padding:5px 12px;
+  font-size:12px;font-weight:700;letter-spacing:0.3px;
+}
+.chip{
+  display:inline-flex;align-items:center;gap:6px;
+  border-radius:100px;padding:7px 16px;
+  font-size:13px;font-weight:500;border:1.5px solid;
+  transition:all 0.2s;
+}
+
+/* ─── HIGHLIGHT BOX ─── */
+.highlight{
+  border-radius:var(--r-2xl);padding:40px;
+  display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;
+}
+.highlight img{width:100%;height:300px;object-fit:cover;border-radius:var(--r-xl)}
+.highlight .img-fallback{height:300px;border-radius:var(--r-xl)}
+@media(max-width:700px){.highlight{grid-template-columns:1fr}}
+
+/* ─── TABLE ─── */
+.tbl-wrap{overflow-x:auto;border-radius:var(--r-lg);border:1.5px solid #e8e4e0}
+table{width:100%;border-collapse:collapse}
+th{
+  background:#f0ece8;padding:14px 20px;
+  font-size:12px;color:var(--text2);letter-spacing:0.8px;
+  text-align:left;text-transform:uppercase;font-weight:700;
+  border-bottom:2px solid #ddd8d2;
+}
+td{padding:16px 20px;font-size:14px;border-bottom:1px solid #f0ece8;color:var(--text2)}
+td:first-child{color:var(--text);font-weight:500}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#faf8f5}
+
+/* ─── TIP BOX ─── */
+.tip{
+  display:flex;gap:14px;align-items:flex-start;
+  border-radius:var(--r);padding:16px 20px;
+  font-size:13px;line-height:1.7;margin:16px 0;
+}
+.tip.warn{background:#fff7ed;border:1.5px solid #fed7aa;color:#92400e}
+.tip.info{background:#eff6ff;border:1.5px solid #bfdbfe;color:#1e40af}
+.tip.good{background:#f0fdf4;border:1.5px solid #bbf7d0;color:#14532d}
+.tip.danger{background:#fff1f2;border:1.5px solid #fecdd3;color:#9f1239}
+.tip-ico{font-size:18px;flex-shrink:0;margin-top:1px}
+.tip strong{font-weight:700}
+
+/* ─── PRICE ROW ─── */
+.pr{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #f0ece8;font-size:14px}
+.pr:last-child{border-bottom:none}
+.pr-label{color:var(--text2)}
+.pr-val{font-weight:700}
+
+/* ─── LINK BUTTON ─── */
+.link-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1.5px solid;border-radius:100px;
+  padding:8px 16px;font-size:12px;font-weight:600;
+  transition:all 0.2s;cursor:pointer;text-decoration:none;
+}
+.link-btn:hover{opacity:0.8;transform:translateY(-1px)}
+.link-btn-red{color:var(--red);border-color:var(--red);background:#fff1f3}
+.link-btn-blue{color:var(--blue);border-color:var(--blue);background:#eff6ff}
+.link-btn-green{color:var(--green);border-color:var(--green);background:#f0fdf4}
+.link-btn-orange{color:var(--orange);border-color:var(--orange);background:#fff7ed}
+.link-btn-purple{color:var(--purple);border-color:var(--purple);background:#faf5ff}
+
+/* ─── INFO BLOCK ─── */
+.ib{background:#fff;border:1.5px solid #e8e4e0;border-radius:var(--r-lg);padding:24px}
+.ib h3{font-size:16px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.ib ul{list-style:none}
+.ib ul li{
+  padding:9px 0;border-bottom:1px solid #f4f1ed;
+  font-size:13px;color:var(--text2);line-height:1.6;
+  display:flex;gap:10px;align-items:flex-start;
+}
+.ib ul li:last-child{border-bottom:none}
+.ib ul li::before{content:'·';color:var(--text3);font-size:18px;line-height:1.2;flex-shrink:0}
+.ib ul li strong{color:var(--text);font-weight:600}
+
+/* ─── PLAN STEPS ─── */
+.plan-box{background:linear-gradient(135deg,#f0fdf4,#eff6ff);border:1.5px solid #d1fae5;border-radius:var(--r-2xl);padding:32px}
+.plan-step{display:flex;gap:16px;align-items:flex-start;padding:14px 0;border-bottom:1px solid rgba(0,0,0,0.06)}
+.plan-step:last-child{border-bottom:none}
+.step-num{
+  width:34px;height:34px;flex-shrink:0;border-radius:50%;
+  background:#fff;border:2px solid #d1fae5;box-shadow:var(--shadow-xs);
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:var(--green);
+}
+.step-time{font-size:11px;color:var(--text3);margin-bottom:3px;font-weight:600;letter-spacing:0.5px}
+.step-name{font-size:15px;font-weight:700;color:var(--text);margin-bottom:2px}
+.step-note{font-size:12px;color:var(--text2)}
+
+/* ─── SCROLL ANIMATIONS ─── */
+.fade{opacity:0;transform:translateY(28px);transition:opacity 0.7s ease,transform 0.7s ease}
+.fade.in{opacity:1;transform:translateY(0)}
+.fade:nth-child(2){transition-delay:.1s}
+.fade:nth-child(3){transition-delay:.18s}
+.fade:nth-child(4){transition-delay:.26s}
+.fade:nth-child(5){transition-delay:.34s}
+.fade:nth-child(6){transition-delay:.42s}
+
+/* ─── SECTION COLOR THEMES ─── */
+.sec-gourmet .sh-tag{background:#fff1f2;color:var(--red)}
+.sec-beauty .sh-tag{background:#faf5ff;color:var(--purple)}
+.sec-shopping .sh-tag{background:#f0fdf4;color:var(--green)}
+.sec-activities .sh-tag{background:#eff6ff;color:var(--blue)}
+.sec-markets .sh-tag{background:#fff7ed;color:var(--orange)}
+.sec-family .sh-tag{background:#f0fdf4;color:var(--teal)}
+
+/* ─── RESTAURANT RANK ─── */
+.rank-badge{
+  width:36px;height:36px;border-radius:50%;flex-shrink:0;
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:800;
+}
+
+/* ─── DOWNTIME ROWS ─── */
+.dt-row{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #f0ece8}
+.dt-row:last-child{border-bottom:none}
+.dt-ico{
+  width:28px;height:28px;border-radius:50%;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;font-size:12px;margin-top:2px;
+}
+.dt-ok{background:#d1fae5;color:var(--green)}
+.dt-warn{background:#fef3c7;color:#b45309}
+.dt-bad{background:#fee2e2;color:var(--red)}
+.dt-name{font-size:14px;font-weight:600;margin-bottom:2px;color:var(--text)}
+.dt-detail{font-size:12px;color:var(--text2)}
+
+/* ─── FOOTER ─── */
+.footer{
+  background:linear-gradient(135deg,#ff6b9d,#ff7c2a,#fbbf24);
+  padding:80px 24px;text-align:center;color:#fff;
+}
+.footer-box{max-width:680px;margin:0 auto}
+.footer-emoji{font-size:72px;margin-bottom:20px;display:block;animation:wiggle 2s ease-in-out infinite}
+@keyframes wiggle{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.footer-title{font-family:'Noto Serif JP',serif;font-size:clamp(28px,6vw,52px);font-weight:900;margin-bottom:12px;line-height:1.1}
+.footer-sub{font-size:17px;opacity:0.9;line-height:1.65;margin-bottom:32px}
+.footer-chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:32px}
+.footer-chip{background:rgba(255,255,255,0.22);border:1.5px solid rgba(255,255,255,0.4);backdrop-filter:blur(8px);border-radius:100px;padding:9px 20px;font-size:13px;font-weight:600;color:#fff}
+.footer-info{font-size:12px;opacity:0.7;margin-top:24px}
+
+/* ─── SECTION DIVIDER ─── */
+.wave-divider{line-height:0;overflow:hidden;margin-top:-1px}
+.wave-divider svg{display:block;width:100%}
+
+/* ─── SECTION TITLE ACCENT ─── */
+.sh-title::after{
+  content:'';display:block;width:60px;height:4px;
+  border-radius:2px;margin:16px auto 0;
+  background:linear-gradient(90deg,var(--red),var(--orange),var(--gold));
+}
+.sec-beauty .sh-title::after{background:linear-gradient(90deg,var(--purple),var(--indigo),var(--blue))}
+.sec-shopping .sh-title::after{background:linear-gradient(90deg,var(--green),var(--teal))}
+.sec-activities .sh-title::after{background:linear-gradient(90deg,var(--blue),var(--indigo))}
+.sec-markets .sh-title::after{background:linear-gradient(90deg,var(--orange),var(--gold))}
+.sec-family .sh-title::after{background:linear-gradient(90deg,var(--teal),var(--green))}
+
+/* ─── CARD IMAGE OVERLAY ─── */
+.card .img-wrap::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;height:40%;
+  background:linear-gradient(transparent,rgba(0,0,0,0.08));
+  pointer-events:none;transition:opacity 0.3s;
+}
+.card:hover .img-wrap::after{opacity:0}
+
+/* ─── PARALLAX BANNER ─── */
+.parallax-banner{
+  position:relative;height:320px;overflow:hidden;
+  background-attachment:fixed;background-size:cover;background-position:center;
+}
+@media(max-width:600px){.parallax-banner{background-attachment:scroll}}
+
+/* ─── NAV ACTIVE COLORS ─── */
+.nav-btn.active[data-section="gourmet"]{background:var(--red)}
+.nav-btn.active[data-section="beauty"]{background:var(--purple)}
+.nav-btn.active[data-section="shopping"]{background:var(--green)}
+.nav-btn.active[data-section="activities"]{background:var(--blue)}
+.nav-btn.active[data-section="markets"]{background:var(--orange)}
+.nav-btn.active[data-section="family"]{background:var(--teal)}
+
+/* ─── MISC ─── */
+/* ─── PHOTO GALLERY ─── */
+.photo-strip{
+  display:flex;gap:14px;overflow-x:auto;padding:8px 0 16px;
+  scrollbar-width:thin;scrollbar-color:#ddd #f5f5f5;
+  -webkit-overflow-scrolling:touch;
+}
+.photo-strip::-webkit-scrollbar{height:5px}
+.photo-strip::-webkit-scrollbar-thumb{background:#ccc;border-radius:3px}
+.photo-strip-item{
+  flex-shrink:0;border-radius:var(--r-lg);overflow:hidden;
+  position:relative;box-shadow:var(--shadow-sm);
+  transition:transform 0.3s ease;
+}
+.photo-strip-item:hover{transform:scale(1.03)}
+.photo-strip-item img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-strip-caption{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:10px 14px;
+  background:linear-gradient(transparent,rgba(0,0,0,0.65));
+  color:#fff;font-size:12px;font-weight:600;letter-spacing:0.3px;
+}
+.photo-grid-mosaic{
+  display:grid;gap:10px;
+  grid-template-columns:repeat(4,1fr);
+  grid-auto-rows:160px;
+}
+.photo-grid-mosaic .mosaic-lg{grid-column:span 2;grid-row:span 2}
+.photo-grid-mosaic .mosaic-item{
+  border-radius:var(--r-lg);overflow:hidden;position:relative;
+  box-shadow:var(--shadow-xs);
+}
+.photo-grid-mosaic .mosaic-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.5s ease}
+.photo-grid-mosaic .mosaic-item:hover img{transform:scale(1.08)}
+.photo-grid-mosaic .mosaic-item .mosaic-label{
+  position:absolute;bottom:0;left:0;right:0;
+  padding:8px 12px;
+  background:linear-gradient(transparent,rgba(0,0,0,0.6));
+  color:#fff;font-size:11px;font-weight:600;
+}
+@media(max-width:600px){
+  .photo-grid-mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px}
+  .photo-strip-item{min-width:200px}
+}
+
+/* ─── HERO PHOTO COLLAGE ─── */
+.hero-photo-row{
+  display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
+  margin-top:32px;animation:fadeSlideUp 0.8s ease 1s both;
+}
+.hero-photo-thumb{
+  width:80px;height:80px;border-radius:16px;overflow:hidden;
+  border:3px solid rgba(255,255,255,0.5);box-shadow:0 4px 16px rgba(0,0,0,0.2);
+  transition:transform 0.3s;
+}
+.hero-photo-thumb:hover{transform:scale(1.15) rotate(-3deg)}
+.hero-photo-thumb img{width:100%;height:100%;object-fit:cover}
+
+.text-center{text-align:center}
+.mt-8{margin-top:8px}.mt-16{margin-top:16px}.mt-24{margin-top:24px}.mt-32{margin-top:32px}.mt-40{margin-top:40px}
+.mb-8{margin-bottom:8px}.mb-16{margin-bottom:16px}.mb-24{margin-bottom:24px}.mb-32{margin-bottom:32px}
+.flex{display:flex}.gap-8{gap:8px}.gap-12{gap:12px}.gap-16{gap:16px}.wrap{flex-wrap:wrap}.items-center{align-items:center}
+.bold{font-weight:700}.text-sm{font-size:13px}.text-xs{font-size:11px}
+.color-red{color:var(--red)}.color-gold{color:var(--gold)}.color-green{color:var(--green)}.color-blue{color:var(--blue)}
+.rounded{border-radius:var(--r-lg);overflow:hidden}
+</style>
+</head>
+<body>
+
+<!-- ═══ HERO ═══ -->
+<header class="hero">
+  <div class="hero-bg-layer"></div>
+  <div class="hero-circles">
+    <span></span><span></span><span></span><span></span>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">🇰🇷 2026年6月10日〜12日・12名・2泊3日</div>
+    <h1 class="hero-main">
+      <span class="accent">Seoul Complete Guide</span>
+      食べる・キレイになる<br>買う・遊ぶ、<br>全部ここにある。
+    </h1>
+    <p class="hero-sub">グルメ 20選 / 美容クリニック 5院 / ショッピング完全版 / 体験アクティビティ / 子連れ対応情報</p>
+    <div class="hero-chips">
+      <span class="hero-chip">🍖 焼肉&グルメ</span>
+      <span class="hero-chip">💆 美容クリニック</span>
+      <span class="hero-chip">🛍 オリーブヤング</span>
+      <span class="hero-chip">🏯 景福宮&韓服</span>
+      <span class="hero-chip">♨️ チムジルバン</span>
+    </div>
+    <div class="hero-photo-row">
+      <div class="hero-photo-thumb"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Korean_barbeque-Samgyeopsal-01.jpg/200px-Korean_barbeque-Samgyeopsal-01.jpg" alt="焼肉" loading="lazy"></div>
+      <div class="hero-photo-thumb"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Female_Hanbok_From_South_Korea.jpg/200px-Female_Hanbok_From_South_Korea.jpg" alt="韓服" loading="lazy"></div>
+      <div class="hero-photo-thumb"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Bingsu_2.jpg/200px-Bingsu_2.jpg" alt="ビンス" loading="lazy"></div>
+      <div class="hero-photo-thumb"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Myeongdong_night_market_seoul_4.jpg/200px-Myeongdong_night_market_seoul_4.jpg" alt="明洞屋台" loading="lazy"></div>
+      <div class="hero-photo-thumb"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Ganjang-gejang.jpg/200px-Ganjang-gejang.jpg" alt="ケジャン" loading="lazy"></div>
+      <div class="hero-photo-thumb"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Korean_cosmetic_products.jpg/200px-Korean_cosmetic_products.jpg" alt="Kビューティ" loading="lazy"></div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>SCROLL</span>
+      <span class="bounce-arrow">↓</span>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ STICKY NAV ═══ -->
+<nav class="nav">
+  <div class="nav-inner">
+    <button class="nav-btn active" data-section="gourmet" onclick="gotoSection('gourmet')">🍖 グルメ</button>
+    <button class="nav-btn" data-section="beauty" onclick="gotoSection('beauty')">💆 美容クリニック</button>
+    <button class="nav-btn" data-section="shopping" onclick="gotoSection('shopping')">🛍 ショッピング</button>
+    <button class="nav-btn" data-section="activities" onclick="gotoSection('activities')">🎭 体験</button>
+    <button class="nav-btn" data-section="markets" onclick="gotoSection('markets')">🏪 市場&カフェ</button>
+    <button class="nav-btn" data-section="family" onclick="gotoSection('family')">👶 子連れ情報</button>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════
+     GOURMET
+═══════════════════════════════════════════════ -->
+<div id="gourmet" style="background:#fff">
+<div class="section sec-gourmet">
+
+  <div class="sh fade">
+    <div class="sh-tag">🍖 Gourmet</div>
+    <h2 class="sh-title">食べないと損する<br>ソウルグルメ全集</h2>
+    <p class="sh-desc">12名でも安心の大型店から、ミシュラン掲載の名店まで。本場の味を全力で楽しもう。</p>
+  </div>
+
+  <!-- ★ 最推薦ハイライト -->
+  <div class="highlight fade" style="background:linear-gradient(135deg,#fff1f2,#fff7ed);border:2px solid #fecdd3;margin-bottom:40px">
+    <div>
+      <div class="tag" style="background:#ff4b6e;color:#fff;margin-bottom:14px">👑 DAY1 ディナー 最推薦</div>
+      <h3 style="font-size:32px;font-weight:900;margin-bottom:4px;line-height:1.2">黄金牧場</h3>
+      <p style="color:var(--text3);font-size:14px;margin-bottom:16px">황금목장 明洞本店</p>
+      <div class="flex gap-8 wrap mb-16">
+        <span class="chip" style="color:var(--red);border-color:#fecdd3;background:#fff1f2">⏰ 24時間・年中無休</span>
+        <span class="chip" style="color:var(--blue);border-color:#bfdbfe;background:#eff6ff">🚇 明洞駅8番出口 徒歩2分</span>
+        <span class="chip" style="color:var(--green);border-color:#bbf7d0;background:#f0fdf4">🚪 個室あり</span>
+        <span class="chip" style="color:var(--purple);border-color:#e9d5ff;background:#faf5ff">🇯🇵 日本語スタッフ</span>
+      </div>
+      <p style="color:var(--text2);font-size:14px;line-height:1.75;margin-bottom:20px">4階建ての超大型店。12名でも余裕で対応。<strong style="color:var(--text)">1++韓牛盛り合わせ</strong>と黄金熟成サムギョプサルが絶品。コネスト経由で予約すると最大10%OFFクーポンあり。</p>
+      <div class="pr"><span class="pr-label">韓牛コース</span><span class="pr-val color-red">35,000〜90,000W/人</span></div>
+      <div class="pr"><span class="pr-label">豚肉セット</span><span class="pr-val color-red">25,000〜50,000W</span></div>
+      <div class="flex gap-8 wrap mt-16">
+        <a href="https://www.konest.com/" target="_blank" class="link-btn link-btn-red">📅 コネストで予約 →</a>
+      </div>
+    </div>
+    <div class="img-wrap rounded" style="height:300px">
+      <img src="https://images.unsplash.com/photo-1708388066811-906f2f678a84?w=700&auto=format&fit=crop&q=80" alt="黄金牧場 韓国焼肉" onerror="showFallback(this,'linear-gradient(135deg,#ff6b9d,#ff4b6e)','🥩')">
+    </div>
+  </div>
+
+  <!-- CARD GRID: 主な焼肉店 -->
+  <div class="g3 fade" style="margin-bottom:40px">
+    <div class="card">
+      <div class="img-wrap" style="height:180px">
+        <img src="https://images.unsplash.com/photo-1673415368611-1533da2872f9?w=600&auto=format&fit=crop&q=80" alt="大家（テガ）ホルモン焼肉" loading="lazy" onerror="showFallback(this,'linear-gradient(135deg,#ff7c2a,#fbbf24)','🥓')">
+      </div>
+      <div style="padding:26px">
+        <div class="tag" style="background:#fff1f2;color:var(--red);margin-bottom:10px">大人数OK</div>
+        <h3 style="font-size:18px;font-weight:800;margin-bottom:8px">大家（テガ）</h3>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;margin-bottom:14px">各フロア60名収容の超大型店。<strong style="color:var(--text)">ホルモン・テッチャン</strong>が名物。明洞駅9番出口すぐ。</p>
+        <div class="pr"><span class="pr-label">予算/人</span><span class="pr-val color-gold">15,000〜35,000W</span></div>
+        <div class="mt-16">
+          <a href="https://www.konest.com/" target="_blank" class="link-btn link-btn-orange">コネスト予約代行 →</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="img-wrap" style="height:180px">
+        <img src="https://images.unsplash.com/photo-1550388341-d3d5ac2a724e?w=600&auto=format&fit=crop&q=80" alt="河南テジチッ サムギョプサル" loading="lazy" onerror="showFallback(this,'linear-gradient(135deg,#ff9f0a,#ff6b9d)','🥓')">
+      </div>
+      <div style="padding:26px">
+        <div class="tag" style="background:#fff7ed;color:var(--orange);margin-bottom:10px">サムギョプサル</div>
+        <h3 style="font-size:18px;font-weight:800;margin-bottom:8px">河南テジチッ 明洞1号店</h3>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;margin-bottom:14px">炭火で焼く厚切りサムギョプサルの人気チェーン。日本語メニューあり。15:00〜24:00営業。</p>
+        <div class="pr"><span class="pr-label">予算/人</span><span class="pr-val color-gold">20,000〜35,000W</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="img-wrap" style="height:180px">
+        <img src="https://images.unsplash.com/photo-1550388342-b3fd986e4e67?w=600&auto=format&fit=crop&q=80" alt="月火食堂 熟成サムギョプサル" loading="lazy" onerror="showFallback(this,'linear-gradient(135deg,#6366f1,#8b5cf6)','⭐')">
+      </div>
+      <div style="padding:26px">
+        <div class="tag" style="background:#fef9c3;color:#854d0e;margin-bottom:10px">⭐ ミシュラン 2025</div>
+        <h3 style="font-size:18px;font-weight:800;margin-bottom:8px">月火食堂（麻浦本店）</h3>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;margin-bottom:14px">3週間蜜ろう熟成サムギョプサルが名物。<strong style="color:var(--text)">Instagram DM</strong>で日本語予約可。2F50名収容。</p>
+        <div class="pr"><span class="pr-label">予算/人</span><span class="pr-val color-gold">40,000〜50,000W</span></div>
+        <div class="mt-16">
+          <a href="https://www.instagram.com/wolhwa_sikdang_mapo/" target="_blank" class="link-btn link-btn-purple">📸 Instagram予約 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- サムギョプサルランキング -->
+  <div class="fade mb-32">
+    <h3 style="font-size:24px;font-weight:900;margin-bottom:20px;display:flex;align-items:center;gap:8px">🥇 サムギョプサル名店ランキング</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>順位</th><th>店名</th><th>エリア</th><th>特徴</th><th>予算/人</th><th>12名対応</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="rank-badge" style="background:linear-gradient(135deg,#fbbf24,#f59e0b);color:#fff">1</span></td>
+            <td><strong>クムテジ食堂</strong><br><span style="font-size:11px;color:var(--text3)">금돼지식당</span></td>
+            <td>薬水</td>
+            <td><span class="tag" style="background:#fef9c3;color:#854d0e">⭐ ミシュラン2019-2025</span><br><span style="font-size:12px">骨付きサムギョプ（ポンサム）</span></td>
+            <td style="color:var(--gold);font-weight:700">20,000〜30,000W</td>
+            <td><span class="tag" style="background:#fff7ed;color:var(--orange)">⚠️ 困難 開店前並び推奨</span></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge" style="background:#e5e7eb;color:#374151">2</span></td>
+            <td><strong>月火食堂</strong></td>
+            <td>麻浦</td>
+            <td>蜜ろう熟成 / IG日本語予約可</td>
+            <td style="color:var(--gold);font-weight:700">40,000〜50,000W</td>
+            <td><span class="tag" style="background:#d1fae5;color:var(--green)">✅ OK</span></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge" style="background:#d97706;color:#fff;opacity:0.7">3</span></td>
+            <td><strong>クッタン</strong><br><span style="font-size:11px;color:var(--text3)">꿉당</span></td>
+            <td>新沙</td>
+            <td>ビブグルマン / 熟成焼肉</td>
+            <td style="color:var(--gold);font-weight:700">25,000〜40,000W</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge" style="background:#f3f4f6;color:#6b7280">4</span></td>
+            <td><strong>河南テジチッ</strong></td>
+            <td>全国チェーン</td>
+            <td>炭火厚切り / 日本語メニュー</td>
+            <td style="color:var(--gold);font-weight:700">20,000〜35,000W</td>
+            <td><span class="tag" style="background:#d1fae5;color:var(--green)">✅ OK</span></td>
+          </tr>
+          <tr>
+            <td><span class="rank-badge" style="background:#f3f4f6;color:#6b7280">5</span></td>
+            <td><strong>オントリセンコギ</strong></td>
+            <td>明洞等</td>
+            <td>食べ放題15,800W〜</td>
+            <td style="color:var(--green);font-weight:700">15,000〜20,000W</td>
+            <td><span class="tag" style="background:#d1fae5;color:var(--green)">✅ OK</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- フォトストリップ：ソウルグルメ -->
+  <div class="fade mb-32">
+    <h3 style="font-size:20px;font-weight:800;margin-bottom:16px;display:flex;align-items:center;gap:8px">📸 ソウルグルメ フォトギャラリー</h3>
+    <div class="photo-strip">
+      <div class="photo-strip-item" style="width:260px;height:180px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Korean_barbeque-Samgyeopsal-01.jpg/400px-Korean_barbeque-Samgyeopsal-01.jpg" alt="サムギョプサル" loading="lazy">
+        <div class="photo-strip-caption">🔥 炭火サムギョプサル</div>
+      </div>
+      <div class="photo-strip-item" style="width:260px;height:180px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Dak-han-mari_3.jpg/400px-Dak-han-mari_3.jpg" alt="タッカンマリ" loading="lazy">
+        <div class="photo-strip-caption">🐔 タッカンマリ</div>
+      </div>
+      <div class="photo-strip-item" style="width:260px;height:180px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Ganjang-gejang.jpg/400px-Ganjang-gejang.jpg" alt="カンジャンケジャン" loading="lazy">
+        <div class="photo-strip-caption">🦀 カンジャンケジャン</div>
+      </div>
+      <div class="photo-strip-item" style="width:260px;height:180px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Korean.noodle-Kalguksu-01.jpg/400px-Korean.noodle-Kalguksu-01.jpg" alt="カルグクス" loading="lazy">
+        <div class="photo-strip-caption">🍜 カルグクス</div>
+      </div>
+      <div class="photo-strip-item" style="width:260px;height:180px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Korean_pancake-Bindaetteok-02.jpg/400px-Korean_pancake-Bindaetteok-02.jpg" alt="ビンデトック" loading="lazy">
+        <div class="photo-strip-caption">🥞 ビンデトック</div>
+      </div>
+      <div class="photo-strip-item" style="width:260px;height:180px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Chimaek_%28fried_chicken_and_beer%29.jpg" alt="チメク" loading="lazy">
+        <div class="photo-strip-caption">🍗 チメク（チキン＆ビール）</div>
+      </div>
+      <div class="photo-strip-item" style="width:260px;height:180px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Dolsot_bibimbap_with_kalbi_-korean_%2814369740964%29.jpg" alt="ビビンバ" loading="lazy">
+        <div class="photo-strip-caption">🍚 石焼ビビンバ</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- その他グルメ -->
+  <div class="g2 fade">
+    <!-- タッカンマリ -->
+    <div class="card card-horizontal" style="display:grid;grid-template-columns:180px 1fr">
+      <div class="img-wrap" style="height:100%;min-height:220px">
+        <img src="https://images.unsplash.com/photo-1658654035126-b6e1f8c07de5?w=400&auto=format&fit=crop&q=80" alt="タッカンマリ" loading="lazy" onerror="showFallback(this,'linear-gradient(135deg,#fbbf24,#f59e0b)','🐔')">
+      </div>
+      <div style="padding:26px">
+        <div class="tag" style="background:#fff7ed;color:var(--orange);margin-bottom:10px">🐔 タッカンマリ</div>
+        <h3 style="font-size:17px;font-weight:800;margin-bottom:8px">陳玉華ハルメ 元祖タッカンマリ</h3>
+        <p style="font-size:13px;color:var(--text2);line-height:1.65;margin-bottom:10px">1978年創業の東大門横丁の超有名店。1羽<strong style="color:var(--text)">25,000〜30,000W（2〜3人前）</strong>。〆のククスと餅追加は必須！</p>
+        <div class="tip info" style="margin:0;padding:10px 14px"><span class="tip-ico">💡</span><div><strong>12名なら元祖ウォンハルメ（同横丁・約250席）</strong>が確実。予約不可・番号札制。</div></div>
+      </div>
+    </div>
+    <!-- カンジャンケジャン -->
+    <div class="card card-horizontal" style="display:grid;grid-template-columns:180px 1fr">
+      <div class="img-wrap" style="height:100%;min-height:220px">
+        <img src="https://images.unsplash.com/photo-1675060849242-8b69861fae88?w=400&auto=format&fit=crop&q=80" alt="カンジャンケジャン" loading="lazy" onerror="showFallback(this,'linear-gradient(135deg,#06b6d4,#3b82f6)','🦀')">
+      </div>
+      <div style="padding:26px">
+        <div class="tag" style="background:#eff6ff;color:var(--blue);margin-bottom:10px">🦀 6月が旬！</div>
+        <h3 style="font-size:17px;font-weight:800;margin-bottom:6px">カンジャンケジャン</h3>
+        <p style="font-size:12px;color:var(--text3);margin-bottom:8px">プロカンジャンケジャン 新沙本店</p>
+        <p style="font-size:13px;color:var(--text2);line-height:1.65;margin-bottom:10px">1980年創業。個室あり・日本語対応あり。<span style="color:var(--orange);font-weight:700">6月はワタリガニのメス蟹が最高の旬！</span>ケアルビビンパッ（カニ味噌混ぜご飯）が絶品。</p>
+        <div class="pr" style="padding:8px 0"><span class="pr-label">1人あたり</span><span class="pr-val color-gold">40,000〜50,000W</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- チメク・明洞餃子 -->
+  <div class="g2 fade mt-24">
+    <div class="ib">
+      <h3>🍗 チメク（チキン＆ビール）</h3>
+      <ul>
+        <li><strong>bhcチキン</strong> — プリンクルチキン大人気。17,000〜22,000W</li>
+        <li><strong>教村チキン</strong> — ハニーオリジナル味が名物</li>
+        <li><strong>テイクアウト推奨</strong> — 12名で店内は狭いため、ホテルで楽しむのが定番スタイル！</li>
+      </ul>
+    </div>
+    <div class="ib" style="border-left:4px solid var(--gold)">
+      <h3>🍜 明洞餃子（명동교자）</h3>
+      <div style="display:inline-flex;align-items:center;gap:6px;background:#fef9c3;border:1px solid #fde68a;color:#854d0e;border-radius:6px;padding:4px 10px;font-size:11px;font-weight:700;margin-bottom:12px">⭐ ミシュラン2017〜2025年連続掲載</div>
+      <ul>
+        <li><strong>カルグクス</strong> 12,000W — 絶品手打ち麺</li>
+        <li><strong>蒸し餃子10個</strong> 13,000W</li>
+        <li><strong>6月限定コングクス</strong>（冷豆乳麺）13,000W</li>
+        <li>麺・キムチおかわり無料。辛くないので<strong>子連れ・シニアに最適</strong></li>
+        <li>3階建て大型店。行列しても10〜20分で入れる</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     BEAUTY CLINICS
+═══════════════════════════════════════════════ -->
+<div class="wave-divider"><svg viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 48h1440V16c-240 20-480-12-720 8S240 0 0 24v24z" fill="#faf8f5"/></svg></div>
+<div id="beauty" style="background:var(--bg-warm)">
+<div class="section sec-beauty">
+
+  <div class="sh fade">
+    <div class="sh-tag">💆 Beauty Clinic</div>
+    <h2 class="sh-title">韓国で<br>キレイになろう</h2>
+    <p class="sh-desc">日本の1/4〜1/10の価格で受けられる美容施術。ほくろ・シミ取りから本格ケアまで。</p>
+  </div>
+
+  <!-- 価格比較 -->
+  <div class="fade price-compare-wrap" style="display:flex;gap:20px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:48px">
+    <div style="text-align:center;background:#fff;border:2px solid #e9d5ff;border-radius:var(--r-xl);padding:24px 32px;box-shadow:var(--shadow-sm)">
+      <div style="font-size:13px;color:var(--text3);margin-bottom:6px">ほくろ除去 1個</div>
+      <div style="font-size:40px;font-weight:900;color:var(--purple)">330円〜</div>
+      <div style="font-size:12px;color:var(--text3)">（3,000W〜）</div>
+    </div>
+    <div style="font-size:28px;color:var(--text3)">🆚</div>
+    <div style="text-align:center;background:linear-gradient(135deg,#faf5ff,#eff6ff);border:2px solid #c4b5fd;border-radius:var(--r-xl);padding:24px 32px;box-shadow:var(--shadow)">
+      <div style="font-size:13px;color:var(--text3);margin-bottom:6px">取り放題プラン（日本相当）</div>
+      <div style="font-size:40px;font-weight:900;color:var(--purple)">22,000〜33,000円</div>
+      <div style="font-size:12px;color:var(--green);font-weight:700">日本の1/4〜1/10の価格！</div>
+    </div>
+  </div>
+
+  <!-- クリニックカード -->
+  <div style="display:grid;gap:18px;margin-bottom:40px">
+
+    <!-- 1 ビンセント -->
+    <div class="fade" style="background:#fff;border:2px solid #e9d5ff;border-radius:var(--r-xl);padding:28px;box-shadow:var(--shadow-sm)">
+      <div style="display:grid;grid-template-columns:auto 1fr;gap:20px">
+        <div style="width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--purple),var(--indigo));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:16px;flex-shrink:0">①</div>
+        <div>
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+            <div>
+              <h3 style="font-size:20px;font-weight:800">ビンセントクリニック</h3>
+              <p style="font-size:13px;color:var(--text3)">Vincent Clinic — 明洞で最も日本人に人気</p>
+            </div>
+            <span class="chip" style="color:var(--green);border-color:#bbf7d0;background:#f0fdf4">🇯🇵 日本人スタッフ常駐</span>
+          </div>
+          <div class="flex gap-8 wrap mb-16">
+            <span class="chip" style="color:var(--text2);border-color:#e8e4e0;background:#fff">🚇 明洞駅4番出口すぐ 9F</span>
+            <span class="chip" style="color:var(--text2);border-color:#e8e4e0;background:#fff">⏰ 8:00〜17:00（木曜定休）</span>
+          </div>
+          <div class="tbl-wrap" style="margin-bottom:14px">
+            <table>
+              <thead><tr><th>施術</th><th>料金</th><th>円換算</th></tr></thead>
+              <tbody>
+                <tr><td><strong>シミ・ほくろ・イボ取り放題</strong>（顔/首/手の甲いずれか60分）</td><td style="color:var(--purple);font-weight:700">250,000W</td><td>約27,500円</td></tr>
+                <tr><td>ポテンツァ</td><td style="color:var(--purple);font-weight:700">300,000W</td><td>約33,000円</td></tr>
+                <tr><td>フラクセルレーザー</td><td style="color:var(--purple);font-weight:700">250,000W</td><td>約27,500円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="flex gap-8 wrap">
+            <a href="https://www.konest.com/" target="_blank" class="link-btn link-btn-purple">📅 コネストで予約 →</a>
+            <a href="https://www.veltra.com/jp/asia/korea/seoul/" target="_blank" class="link-btn link-btn-blue">Veltraで予約 →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 クリィム -->
+    <div class="fade" style="background:#fff;border:2px solid #bfdbfe;border-radius:var(--r-xl);padding:28px;box-shadow:var(--shadow-sm)">
+      <div style="display:grid;grid-template-columns:auto 1fr;gap:20px">
+        <div style="width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--teal));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:16px;flex-shrink:0">②</div>
+        <div>
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+            <div>
+              <h3 style="font-size:20px;font-weight:800">クリィムクリニック明洞店</h3>
+              <p style="font-size:13px;color:var(--text3)">Kleam Clinic — 全室個室・ベッド60台</p>
+            </div>
+            <span class="chip" style="color:var(--green);border-color:#bbf7d0;background:#f0fdf4">🇯🇵 日本語カウンセラー常駐</span>
+          </div>
+          <div class="flex gap-8 wrap mb-16">
+            <span class="chip" style="color:var(--text2);border-color:#e8e4e0;background:#fff">🚇 明洞駅6番出口 徒歩5分 4〜5F</span>
+            <span class="chip" style="color:var(--text2);border-color:#e8e4e0;background:#fff">⏰ 平日10:00〜20:00</span>
+          </div>
+          <div class="tbl-wrap" style="margin-bottom:14px">
+            <table>
+              <thead><tr><th>施術</th><th>料金</th><th>円換算</th></tr></thead>
+              <tbody>
+                <tr><td><strong>ワンデー色素パッケージ</strong>（美白＋ピコ＋再生）</td><td style="color:var(--blue);font-weight:700">290,000W</td><td>約31,900円</td></tr>
+                <tr><td><strong>ワンデーシミパッケージ</strong>（ピール＋ピコ＋シミ除去＋白玉注射）</td><td style="color:var(--blue);font-weight:700">349,000W</td><td>約38,400円</td></tr>
+                <tr><td>ポテンツァ 500ショット</td><td style="color:var(--blue);font-weight:700">199,000W</td><td>約21,900円</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="flex gap-8 wrap">
+            <a href="https://www.instagram.com/kleam_jp/" target="_blank" class="link-btn link-btn-blue">📸 Instagram @kleam_jp →</a>
+            <a href="https://www.konest.com/" target="_blank" class="link-btn link-btn-blue">コネストで予約 →</a>
+          </div>
+          <p style="font-size:11px;color:var(--text3);margin-top:8px">LINE予約: <strong>@kleam_jp</strong> | 口コミ：「押し売りなし」「対応が柔軟」</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3〜5 小カード -->
+    <div class="g3 fade">
+      <div style="background:#fff;border:1.5px solid #e8e4e0;border-radius:var(--r-lg);padding:22px;box-shadow:var(--shadow-xs)">
+        <div style="width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--green),var(--teal));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:14px;margin-bottom:14px">③</div>
+        <h3 style="font-size:17px;font-weight:800;margin-bottom:4px">プムクリニック</h3>
+        <p style="font-size:12px;color:var(--text3);margin-bottom:12px">PPEUM Clinic 明洞</p>
+        <p style="font-size:13px;color:var(--text2);margin-bottom:12px;line-height:1.6">色素専用レーザーでほくろ細胞だけに照射。再発率が低い。日本語スタッフあり。</p>
+        <div class="pr"><span class="pr-label">シミ取り3種＋ほくろ30個</span><span class="pr-val color-gold">約4万円</span></div>
+        <a href="https://global.ppeum16.com/" target="_blank" class="link-btn link-btn-green mt-16" style="display:inline-flex">公式サイト →</a>
+      </div>
+      <div style="background:#fff;border:1.5px solid #e8e4e0;border-radius:var(--r-lg);padding:22px;box-shadow:var(--shadow-xs)">
+        <div style="width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--orange),var(--red));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:14px;margin-bottom:14px">④</div>
+        <h3 style="font-size:17px;font-weight:800;margin-bottom:4px">アルムダウンナラ皮膚科</h3>
+        <p style="font-size:12px;color:var(--text3);margin-bottom:12px">明洞店・江南店</p>
+        <p style="font-size:13px;color:var(--text2);margin-bottom:12px;line-height:1.6">皮膚科専門医で安心感。圧倒的価格が魅力。江南店はLINE予約可。</p>
+        <div class="pr"><span class="pr-label">ほくろ1個</span><span class="pr-val" style="color:var(--green)">10,000W（約1,100円）</span></div>
+        <p style="font-size:11px;color:var(--text3);margin-top:8px">LINE（江南店）: <strong>@anaclijapan</strong></p>
+      </div>
+      <div style="background:#fff;border:1.5px solid #e8e4e0;border-radius:var(--r-lg);padding:22px;box-shadow:var(--shadow-xs)">
+        <div style="width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--indigo),var(--blue));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:14px;margin-bottom:14px">⑤</div>
+        <h3 style="font-size:17px;font-weight:800;margin-bottom:4px">GOLD Jクリニック</h3>
+        <p style="font-size:12px;color:var(--text3);margin-bottom:12px">江南 — 宣陵駅1番出口付近</p>
+        <p style="font-size:13px;color:var(--text2);margin-bottom:12px;line-height:1.6">リフティング・フィラー主力。カンナムオンニアプリで口コミ545件。カスタム色素治療あり。</p>
+        <div class="tip warn" style="margin:0;padding:10px 12px;font-size:12px"><span class="tip-ico" style="font-size:14px">⚠️</span><div>ほくろ除去料金は公式非掲載。<strong>事前にLINEで要確認</strong></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ダウンタイム + 予算 -->
+  <div class="g2 fade">
+    <div>
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">⏱ ダウンタイムの目安</h3>
+      <div style="background:#fff;border:1.5px solid #e8e4e0;border-radius:var(--r-lg);padding:20px">
+        <div class="dt-row">
+          <div class="dt-ico dt-ok">✓</div>
+          <div><div class="dt-name">ピコトーニング / レーザートーニング</div><div class="dt-detail">ほぼなし。当日メイクOK。2泊3日の旅行に最もおすすめ✨</div></div>
+        </div>
+        <div class="dt-row">
+          <div class="dt-ico dt-ok">✓</div>
+          <div><div class="dt-name">ハイドラフェイシャル / アクアピール</div><div class="dt-detail">ダウンタイムなし。肌ツヤ感UP。</div></div>
+        </div>
+        <div class="dt-row">
+          <div class="dt-ico dt-warn">△</div>
+          <div><div class="dt-name">小さいほくろ除去（数個）</div><div class="dt-detail">再生テープ1〜2週間。マスクで隠せる。</div></div>
+        </div>
+        <div class="dt-row">
+          <div class="dt-ico dt-bad">!</div>
+          <div><div class="dt-name">シミ・ほくろ取り放題（高出力レーザー）</div><div class="dt-detail">テープ保護2週間、かさぶた、赤みあり。帰国後のケア必須。</div></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h3 style="font-size:20px;font-weight:800;margin-bottom:16px">💰 予算別 受けられる施術</h3>
+      <div style="display:grid;gap:12px">
+        <div style="background:#f0fdf4;border:1.5px solid #bbf7d0;border-radius:var(--r);padding:16px;display:flex;justify-content:space-between;align-items:center">
+          <span style="font-weight:700;color:var(--green)">1万円（約90,000W）</span>
+          <span style="font-size:13px;color:var(--text2)">ほくろ除去10〜20個 / ピコトーニング1回</span>
+        </div>
+        <div style="background:#eff6ff;border:1.5px solid #bfdbfe;border-radius:var(--r);padding:16px;display:flex;justify-content:space-between;align-items:center">
+          <span style="font-weight:700;color:var(--blue)">2万円（約180,000W）</span>
+          <span style="font-size:13px;color:var(--text2)">ほくろ除去20個以上 / ポテンツァ1回</span>
+        </div>
+        <div style="background:#faf5ff;border:1.5px solid #e9d5ff;border-radius:var(--r);padding:16px;display:flex;justify-content:space-between;align-items:center">
+          <span style="font-weight:700;color:var(--purple)">3万円（約270,000W）</span>
+          <span style="font-size:13px;color:var(--text2)">シミ・ほくろ取り放題（ビンセント等）</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ビューティフォトバナー -->
+  <div class="fade mt-32 mb-24" style="border-radius:var(--r-2xl);overflow:hidden;position:relative;height:200px">
+    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1200&auto=format&fit=crop&q=80" alt="K-Beauty" loading="lazy" style="width:100%;height:100%;object-fit:cover;filter:brightness(0.7)">
+    <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff">
+      <div>
+        <div style="font-size:40px;margin-bottom:8px">💎</div>
+        <div style="font-size:clamp(20px,4vw,32px);font-weight:900;text-shadow:0 2px 8px rgba(0,0,0,0.3)">韓国で叶える、最高のキレイ</div>
+        <div style="font-size:14px;opacity:0.9;margin-top:6px;text-shadow:0 1px 4px rgba(0,0,0,0.3)">日本の1/4〜1/10の価格で最新美容施術</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip warn fade mt-24">
+    <span class="tip-ico">☀️</span>
+    <div><strong>6月の紫外線に要注意（UV指数7〜9、日本の真夏並み）</strong><br>施術後はSPF50+の日焼け止めを2〜3時間おきに塗り直し。帽子・日傘・UVカットマスクが必携。取り放題プランは帰国後2週間テープを貼り続ける覚悟を。</div>
+  </div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     SHOPPING
+═══════════════════════════════════════════════ -->
+<div class="wave-divider"><svg viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 48h1440V16c-240 20-480-12-720 8S240 0 0 24v24z" fill="#ffffff"/></svg></div>
+<div id="shopping" style="background:#fff">
+<div class="section sec-shopping">
+
+  <div class="sh fade">
+    <div class="sh-tag">🛍 Shopping</div>
+    <h2 class="sh-title">K-コスメから子供服まで<br>ショッピング完全攻略</h2>
+    <p class="sh-desc">賢い免税テクニックも伝授。お得に買い物する方法を全部まとめました。</p>
+  </div>
+
+  <!-- オリーブヤング -->
+  <div class="fade" style="background:linear-gradient(135deg,#f0fdf4,#ecfdf5);border:2px solid #86efac;border-radius:var(--r-2xl);padding:40px;margin-bottom:36px">
+    <div style="display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start;margin-bottom:28px;flex-wrap:wrap">
+      <div>
+        <div class="tag" style="background:#22c55e;color:#fff;margin-bottom:12px">OLIVE YOUNG</div>
+        <h3 style="font-size:28px;font-weight:900;margin-bottom:6px">オリーブヤング</h3>
+        <p style="font-size:14px;color:var(--text2);margin-bottom:14px">明洞タウン店（明洞キル53）が最大・日本語スタッフ常駐・明洞に6店舗あり</p>
+        <div class="flex gap-8 wrap">
+          <span class="chip" style="color:var(--green);border-color:#86efac;background:#fff">💰 15,000W以上で即時免税</span>
+          <span class="chip" style="color:var(--red);border-color:#fca5a5;background:#fff">🔥 6月は大規模セール 最大70%OFF！</span>
+          <a href="https://www.oliveyoung.co.kr/" target="_blank" class="link-btn link-btn-green">公式サイト →</a>
+        </div>
+      </div>
+    </div>
+    <div class="g2">
+      <div>
+        <p style="font-size:12px;font-weight:700;color:var(--text3);margin-bottom:12px;letter-spacing:1px;text-transform:uppercase">✨ おすすめスキンケア</p>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="background:#fff;border-radius:var(--r);padding:10px 14px;font-size:13px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-xs)">🥇 <strong>Torriden</strong> ダイブイン低分子ヒアルロン酸セラム（OYアワード1位）</div>
+          <div style="background:#fff;border-radius:var(--r);padding:10px 14px;font-size:13px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-xs)">🍊 <strong>Goodal</strong> 青みかんビタCセラム（6年連続受賞）</div>
+          <div style="background:#fff;border-radius:var(--r);padding:10px 14px;font-size:13px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-xs)">✨ <strong>numbuzin</strong> 5番 白玉グルタチオンC美容液</div>
+          <div style="background:#fff;border-radius:var(--r);padding:10px 14px;font-size:13px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-xs)">🌿 <strong>Abib</strong> ドクダミスポットパッド</div>
+          <div style="background:#fff;border-radius:var(--r);padding:10px 14px;font-size:13px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-xs)">💧 <strong>ma:nyo</strong> ピュアクレンジングオイル（累計2,000万本）</div>
+        </div>
+      </div>
+      <div>
+        <p style="font-size:12px;font-weight:700;color:var(--text3);margin-bottom:12px;letter-spacing:1px;text-transform:uppercase">💄 おすすめメイク</p>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="background:#fff;border-radius:var(--r);padding:10px 14px;font-size:13px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-xs)">🥇 <strong>JUNG SAEM MOOL</strong> ヌーダークッション（3年連続1位）</div>
+          <div style="background:#fff;border-radius:var(--r);padding:10px 14px;font-size:13px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-xs)">⬛ <strong>HERA</strong> ブラッククッション</div>
+          <div style="background:#fff;border-radius:var(--r);padding:10px 14px;font-size:13px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-xs)">💄 <strong>CLIO</strong> KILL COVERクッション</div>
+          <div style="background:#fff;border-radius:var(--r);padding:10px 14px;font-size:13px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-xs)">👄 <strong>rom&nd</strong> シュガーグレーズティント</div>
+          <div style="background:#fff;border-radius:var(--r);padding:10px 14px;font-size:13px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-xs)">🎨 <strong>WAKEMAKE</strong> ソフトブラリングパレット</div>
+        </div>
+        <div class="tip good mt-16" style="margin-bottom:0"><span class="tip-ico">🌞</span><div><strong>6月必須：</strong> innisfree「ビタCトーンアップサンスクリーン」（SPF50+、1+1企画あり）は現地調達が◎</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- コスメ & ショッピング フォトストリップ -->
+  <div class="fade mb-32">
+    <h3 style="font-size:20px;font-weight:800;margin-bottom:16px;display:flex;align-items:center;gap:8px">📸 K-ビューティ & ショッピングスナップ</h3>
+    <div class="photo-strip">
+      <div class="photo-strip-item" style="width:280px;height:200px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Korean_cosmetic_products.jpg/400px-Korean_cosmetic_products.jpg" alt="韓国コスメ" loading="lazy">
+        <div class="photo-strip-caption">✨ K-コスメコレクション</div>
+      </div>
+      <div class="photo-strip-item" style="width:280px;height:200px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Myeongdong_night_market_seoul_1.jpg/400px-Myeongdong_night_market_seoul_1.jpg" alt="明洞" loading="lazy">
+        <div class="photo-strip-caption">🌃 明洞ネオン街</div>
+      </div>
+      <div class="photo-strip-item" style="width:280px;height:200px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Namdaemun_Market_Alley.jpg/400px-Namdaemun_Market_Alley.jpg" alt="南大門市場" loading="lazy">
+        <div class="photo-strip-caption">🏪 南大門市場の路地</div>
+      </div>
+      <div class="photo-strip-item" style="width:280px;height:200px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Namdaemun_market_in_Seoul_I.jpg/400px-Namdaemun_market_in_Seoul_I.jpg" alt="南大門市場" loading="lazy">
+        <div class="photo-strip-caption">👶 南大門 子供服ストリート</div>
+      </div>
+      <div class="photo-strip-item" style="width:280px;height:200px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Myeongdong_night_market_seoul_4.jpg/400px-Myeongdong_night_market_seoul_4.jpg" alt="明洞屋台" loading="lazy">
+        <div class="photo-strip-caption">🔥 明洞ストリートフード</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 免税 & 南大門 -->
+  <div class="g2 fade mb-24">
+    <div style="background:#fff;border:1.5px solid #e8e4e0;border-radius:var(--r-xl);padding:28px;box-shadow:var(--shadow-sm)">
+      <h3 style="font-size:18px;font-weight:800;margin-bottom:20px">💳 免税制度 3種類の使い分け</h3>
+      <div>
+        <div style="display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #f4f1ed;align-items:flex-start">
+          <div style="width:32px;height:32px;border-radius:50%;background:#d1fae5;color:var(--green);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;flex-shrink:0">①</div>
+          <div><strong style="font-size:14px">即時還付制度（最も簡単）</strong><p style="font-size:13px;color:var(--text2);margin-top:3px">パスポート提示のみで税抜き価格。1回3万〜70万W、滞在合計250万W以下が条件。</p></div>
+        </div>
+        <div style="display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #f4f1ed;align-items:flex-start">
+          <div style="width:32px;height:32px;border-radius:50%;background:#bfdbfe;color:var(--blue);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;flex-shrink:0">②</div>
+          <div><strong style="font-size:14px">オンライン免税店（クーポン重ね技）</strong><p style="font-size:13px;color:var(--text2);margin-top:3px">ロッテ・新羅アプリでクーポン重ねで店舗より安くなることも。<strong>渡航前にアプリ登録必須！</strong></p><a href="https://www.lottedfs.com/" target="_blank" class="link-btn link-btn-blue mt-8" style="display:inline-flex">ロッテ免税店 →</a></div>
+        </div>
+        <div style="display:flex;gap:14px;padding:14px 0;align-items:flex-start">
+          <div style="width:32px;height:32px;border-radius:50%;background:#e9d5ff;color:var(--purple);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;flex-shrink:0">③</div>
+          <div><strong style="font-size:14px">ロッテ免税店明洞本店</strong><p style="font-size:13px;color:var(--text2);margin-top:3px">コネストクーポン「<strong>KNST25LDF</strong>」で最大56ドルOFF（2026年6月30日まで有効情報あり、要確認）</p></div>
+        </div>
+      </div>
+    </div>
+    <div style="background:#fff;border:1.5px solid #fca5a5;border-radius:var(--r-xl);padding:28px;box-shadow:var(--shadow-sm)">
+      <h3 style="font-size:18px;font-weight:800;margin-bottom:6px">👶 南大門市場 — 子供服が激安！</h3>
+      <p style="font-size:13px;color:var(--red);font-weight:700;margin-bottom:14px">韓国の子供服総流通量の90%が南大門市場経由！日本の半額以下</p>
+      <ul style="list-style:none;display:flex;flex-direction:column;gap:8px">
+        <li style="font-size:13px;color:var(--text2);display:flex;gap:8px;align-items:flex-start"><span>📍</span>子供服ビル「<strong style="color:var(--text)">ママ</strong>」（F棟2F・84店舗）</li>
+        <li style="font-size:13px;color:var(--text2);display:flex;gap:8px;align-items:flex-start"><span>📍</span>「<strong style="color:var(--text)">プルデン</strong>」（G棟周辺・約200店）</li>
+        <li style="font-size:13px;color:var(--text2);display:flex;gap:8px;align-items:flex-start"><span>🚇</span>会賢駅6番出口 → GATE4を右折</li>
+        <li style="font-size:13px;color:var(--text2);display:flex;gap:8px;align-items:flex-start"><span>⏰</span>9:30〜17:00（月〜土）</li>
+        <li style="font-size:13px;color:var(--text2);display:flex;gap:8px;align-items:flex-start"><span>☂️</span>2025年アーケード完成！雨でも快適</li>
+      </ul>
+      <div class="tip danger mt-16" style="margin-bottom:0"><span class="tip-ico">⚠️</span><div><strong>現金のみ！</strong> クレカ使用不可の店が多い</div></div>
+    </div>
+  </div>
+
+  <!-- 東大門 -->
+  <div class="ib fade" style="border-left:4px solid var(--indigo)">
+    <h3 style="color:var(--indigo)">🌙 東大門市場 — 深夜ショッピング</h3>
+    <div class="g3" style="margin-top:4px">
+      <div>
+        <p style="font-size:12px;font-weight:700;color:var(--text3);margin-bottom:8px">基本情報</p>
+        <ul>
+          <li>問屋 <strong>20:00〜翌5:00</strong>営業。22時頃がピーク。</li>
+          <li style="color:var(--orange)"><strong>⚠️ 金曜夜は休業ビル多し</strong> → 木曜夜が狙い目</li>
+        </ul>
+      </div>
+      <div>
+        <p style="font-size:12px;font-weight:700;color:var(--text3);margin-bottom:8px">おすすめスポット</p>
+        <ul>
+          <li><strong>DOOTA MALL</strong>（10:30〜21:00）— 初心者向け</li>
+          <li><strong>ハローapM</strong>（24時間）— プチプラファッション向き</li>
+        </ul>
+      </div>
+      <div>
+        <p style="font-size:12px;font-weight:700;color:var(--text3);margin-bottom:8px">旅程メモ</p>
+        <ul>
+          <li>DAY3（帰国日）は17:20発なので夜は行けない</li>
+          <li>行くなら<strong>DAY2の夜</strong>がベスト！</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     ACTIVITIES
+═══════════════════════════════════════════════ -->
+<div class="wave-divider"><svg viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 48h1440V16c-240 20-480-12-720 8S240 0 0 24v24z" fill="#faf8f5"/></svg></div>
+<div id="activities" style="background:var(--bg-warm)">
+<div class="section sec-activities">
+
+  <div class="sh fade">
+    <div class="sh-tag">🎭 Activities</div>
+    <h2 class="sh-title">全員で楽しめる<br>体験アクティビティ</h2>
+    <p class="sh-desc">乳幼児からシニアまで。景福宮から温浴施設まで、思い出に残る体験がここにある。</p>
+  </div>
+
+  <!-- 景福宮メイン -->
+  <div class="highlight fade" style="background:linear-gradient(135deg,#fef9c3,#fff7ed);border:2px solid #fde68a;margin-bottom:32px">
+    <div class="img-wrap rounded" style="height:300px">
+      <img src="https://images.unsplash.com/photo-1631467126558-8f4cebfa2cb2?w=700&auto=format&fit=crop&q=80" alt="景福宮 韓服レンタル" onerror="showFallback(this,'linear-gradient(135deg,#f59e0b,#ef4444)','🏯')">
+    </div>
+    <div>
+      <div class="tag" style="background:#f59e0b;color:#fff;margin-bottom:14px">🆓 韓服着用で入場無料！</div>
+      <h3 style="font-size:28px;font-weight:900;margin-bottom:8px">景福宮＋韓服レンタル</h3>
+      <p style="font-size:14px;color:var(--text2);line-height:1.75;margin-bottom:18px">韓服を着れば<strong style="color:var(--text)">大人3,000Wの入場料が全員無料</strong>になる！50〜75歳代の利用者も多く年齢制限なし。</p>
+      <div class="g2" style="margin-bottom:16px">
+        <div style="background:#fff;border-radius:var(--r);padding:14px">
+          <p style="font-size:12px;font-weight:700;color:var(--text3);margin-bottom:8px">クンカヌンヨウ（宮女狐）</p>
+          <ul style="list-style:none;font-size:12px;color:var(--text2);display:flex;flex-direction:column;gap:4px">
+            <li>景福宮駅2番出口から5m / 約500着</li>
+            <li>13,000〜30,000W / 2時間</li>
+          </ul>
+        </div>
+        <div style="background:#fff;border-radius:var(--r);padding:14px">
+          <p style="font-size:12px;font-weight:700;color:var(--text3);margin-bottom:8px">inkorea韓服</p>
+          <ul style="list-style:none;font-size:12px;color:var(--text2);display:flex;flex-direction:column;gap:4px">
+            <li>2XS〜4XLサイズ対応</li>
+            <li>子供韓服（12か月〜13歳）あり</li>
+            <li>コネスト予約でヘアアレンジ無料</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tip info" style="margin-bottom:14px"><span class="tip-ico">💡</span><div><strong>12名は事前バウチャー購入が必須！</strong> KKday・Klookで購入。着替えに時間がかかるため開店直後（9:00〜9:30）の来店を推奨。</div></div>
+      <div class="flex gap-8 wrap">
+        <a href="https://www.kkday.com/ja/" target="_blank" class="link-btn link-btn-orange">KKdayで予約 →</a>
+        <a href="https://www.klook.com/ja/" target="_blank" class="link-btn link-btn-blue">Klookで予約 →</a>
+        <a href="https://www.konest.com/" target="_blank" class="link-btn link-btn-green">コネストで予約 →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3カード：チムジルバン・ロッテワールド・キムチ -->
+  <div class="g3 fade mb-24">
+    <div class="card">
+      <div class="img-wrap" style="height:180px">
+        <img src="https://images.unsplash.com/photo-1678960591129-ff8db00462e2?w=600&auto=format&fit=crop&q=80" alt="ドラゴンヒルスパ" loading="lazy" onerror="showFallback(this,'linear-gradient(135deg,#06b6d4,#3b82f6)','♨️')">
+      </div>
+      <div style="padding:26px">
+        <div class="tag" style="background:#eff6ff;color:var(--blue);margin-bottom:10px">♨️ 24時間・龍山駅すぐ</div>
+        <h3 style="font-size:17px;font-weight:800;margin-bottom:8px">ドラゴンヒルスパ</h3>
+        <p style="font-size:13px;color:var(--text2);line-height:1.65;margin-bottom:12px">7種のサウナ・汗蒸幕・屋外プール（夏季）。日本語コンシェルジュ常駐。スーツケース無料預かりあり。</p>
+        <div class="pr"><span class="pr-label">入場料（平日）</span><span class="pr-val color-blue">13,000W</span></div>
+        <div class="pr"><span class="pr-label">夜間&土日祝</span><span class="pr-val color-blue">16,000W（12時間）</span></div>
+        <a href="http://www.dragonhillspa.co.kr/" target="_blank" class="link-btn link-btn-blue mt-16" style="display:inline-flex">公式サイト →</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="img-wrap" style="height:180px">
+        <img src="https://images.unsplash.com/photo-1504027973709-58986e840e79?w=600&auto=format&fit=crop&q=80" alt="ロッテワールド" loading="lazy" onerror="showFallback(this,'linear-gradient(135deg,#ef4444,#f59e0b)','🎢')">
+      </div>
+      <div style="padding:26px">
+        <div class="tag" style="background:#fff1f2;color:var(--red);margin-bottom:10px">🎢 雨天OK！屋内テーマパーク</div>
+        <h3 style="font-size:17px;font-weight:800;margin-bottom:8px">ロッテワールド</h3>
+        <p style="font-size:13px;color:var(--text2);line-height:1.65;margin-bottom:12px">世界最大級の屋内テーマパーク。梅雨シーズンの保険として最適。65歳以上はシニア割引あり。</p>
+        <div class="pr"><span class="pr-label">通常料金（大人）</span><span class="pr-val" style="color:var(--text3);text-decoration:line-through">62,000W</span></div>
+        <div class="pr"><span class="pr-label">KKday/Klook事前購入</span><span class="pr-val" style="color:var(--green)">約35%OFF（約4,000円）</span></div>
+        <div class="flex gap-8 wrap mt-16">
+          <a href="https://adventure.lotteworld.com/jpn/" target="_blank" class="link-btn link-btn-red">公式サイト →</a>
+          <a href="https://www.kkday.com/ja/" target="_blank" class="link-btn link-btn-orange">KKday →</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="img-wrap" style="height:180px">
+        <img src="https://images.unsplash.com/photo-1583224964978-2257b960c3d3?w=600&auto=format&fit=crop&q=80" alt="キムチ作り体験" loading="lazy" onerror="showFallback(this,'linear-gradient(135deg,#22c55e,#10b981)','🥬')">
+      </div>
+      <div style="padding:26px">
+        <div class="tag" style="background:#f0fdf4;color:var(--green);margin-bottom:10px">🥬 最大20名対応</div>
+        <h3 style="font-size:17px;font-weight:800;margin-bottom:8px">キムチ作り体験</h3>
+        <p style="font-size:13px;color:var(--text2);line-height:1.65;margin-bottom:12px">キムチ文化体験館（安国駅徒歩7分）。日本語スタッフあり。<strong style="color:var(--text)">作ったキムチ700〜900gを持ち帰れる！</strong></p>
+        <p style="font-size:13px;font-weight:700;color:var(--green);margin-bottom:12px">12名ぴったり対応可能</p>
+        <div class="flex gap-8 wrap">
+          <a href="https://www.klook.com/ja/" target="_blank" class="link-btn link-btn-green">Klookで予約 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ソウル体験フォトモザイク -->
+  <div class="fade mb-32">
+    <h3 style="font-size:20px;font-weight:800;margin-bottom:16px;display:flex;align-items:center;gap:8px">📸 ソウルの絶景＆体験スナップ</h3>
+    <div class="photo-grid-mosaic">
+      <div class="mosaic-item mosaic-lg">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Female_Hanbok_From_South_Korea.jpg/600px-Female_Hanbok_From_South_Korea.jpg" alt="景福宮 韓服" loading="lazy">
+        <div class="mosaic-label">👘 景福宮×韓服体験</div>
+      </div>
+      <div class="mosaic-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg/400px-Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg" alt="景福宮 勤政殿" loading="lazy">
+        <div class="mosaic-label">🏯 勤政殿</div>
+      </div>
+      <div class="mosaic-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg/400px-Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg" alt="北村韓屋村" loading="lazy">
+        <div class="mosaic-label">🏘 北村韓屋村</div>
+      </div>
+      <div class="mosaic-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Hangang_20171020_221112.jpg/400px-Hangang_20171020_221112.jpg" alt="漢江の夜景" loading="lazy">
+        <div class="mosaic-label">🌉 漢江ナイトビュー</div>
+      </div>
+      <div class="mosaic-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Cityscape_of_Yeouido_skyscrapers_and_Hangang_Railway_Bridge_20240501113854.jpg/400px-Cityscape_of_Yeouido_skyscrapers_and_Hangang_Railway_Bridge_20240501113854.jpg" alt="漢江シティスケープ" loading="lazy">
+        <div class="mosaic-label">🌆 漢江×都市パノラマ</div>
+      </div>
+      <div class="mosaic-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Kimchi_making.jpg/400px-Kimchi_making.jpg" alt="キムチ作り" loading="lazy">
+        <div class="mosaic-label">🥬 キムチ作り体験</div>
+      </div>
+      <div class="mosaic-item">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Dragon_Hill_Spa_%26_Resort%2C_Seoul_%2849175167692%29.jpg/400px-Dragon_Hill_Spa_%26_Resort%2C_Seoul_%2849175167692%29.jpg" alt="ドラゴンヒルスパ" loading="lazy">
+        <div class="mosaic-label">♨️ ドラゴンヒルスパ</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Kポップ -->
+  <div class="tip info fade">
+    <span class="tip-ico">💃</span>
+    <div><strong>Kポップダンス体験</strong> — Real K-Pop Dance Studio（弘大エリア）。グループ対応実績豊富で<strong>プライベートクラス（貸切）</strong>がおすすめ。乳幼児・70代には不向きなので参加希望者のみで。<a href="https://www.kkday.com/ja/" target="_blank" style="color:var(--blue);font-weight:700"> KKdayで予約 →</a></div>
+  </div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     MARKETS & CAFES
+═══════════════════════════════════════════════ -->
+<div class="wave-divider"><svg viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 48h1440V16c-240 20-480-12-720 8S240 0 0 24v24z" fill="#ffffff"/></svg></div>
+<div id="markets" style="background:#fff">
+<div class="section sec-markets">
+
+  <div class="sh fade">
+    <div class="sh-tag">🏪 Markets & Cafes</div>
+    <h2 class="sh-title">市場・屋台・カフェ<br>完全攻略</h2>
+    <p class="sh-desc">歴史ある市場から映えカフェ、深夜B級グルメまで。食い倒れ必至のスポット集。</p>
+  </div>
+
+  <!-- 広蔵市場 -->
+  <div class="highlight fade" style="background:linear-gradient(135deg,#fff7ed,#fef9c3);border:2px solid #fed7aa;margin-bottom:32px">
+    <div class="img-wrap rounded" style="height:280px">
+      <img src="https://images.unsplash.com/photo-1628532431030-3b6d433ed166?w=700&auto=format&fit=crop&q=80" alt="広蔵市場の屋台" onerror="showFallback(this,'linear-gradient(135deg,#f59e0b,#ef4444)','🥘')">
+    </div>
+    <div>
+      <div class="tag" style="background:var(--orange);color:#fff;margin-bottom:12px">🏪 広蔵市場</div>
+      <h3 style="font-size:26px;font-weight:900;margin-bottom:4px">広蔵市場（광장시장）</h3>
+      <p style="font-size:13px;color:var(--text3);margin-bottom:14px">地下鉄1号線 鐘路5街駅8番出口 北2Gateが直結 / 10:00〜23:00</p>
+      <div style="background:#fff;border-radius:var(--r-lg);padding:16px;margin-bottom:16px">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #f4f1ed;font-size:13px"><span>🥞 <strong>ビンデトック（緑豆チヂミ）</strong> — スニネピンデトッ</span><span style="color:var(--orange);font-weight:700">5,000W</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #f4f1ed;font-size:13px"><span>🍱 <strong>麻薬キンパ</strong> — モニョキンパプ（元祖）</span><span style="color:var(--orange);font-weight:700">4,000W</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #f4f1ed;font-size:13px"><span>🥩 <strong>ユッケ</strong> — プチョンユッケ（ビブグルマン）</span><span style="color:var(--orange);font-weight:700">35,000W前後</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #f4f1ed;font-size:13px"><span>🍩 <strong>チャッサルクァベギ</strong>（もちドーナツ）</span><span style="color:var(--orange);font-weight:700">1,000W/個</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;font-size:13px"><span>🌶 <strong>トッポッキ</strong> — カンガネトッポッキ（釜山式）</span><span style="color:var(--orange);font-weight:700">6,000W</span></div>
+      </div>
+      <div class="tip warn" style="margin:0"><span class="tip-ico">💡</span><div><strong>12名のコツ：</strong>3〜4名ずつに分かれて食べ歩き。<strong>現金必須</strong>（1人5万〜10万W）。平日10:30〜11:30が空いておすすめ。土日12〜15時は大混雑。</div></div>
+    </div>
+  </div>
+
+  <!-- 通仁市場 + 明洞屋台 -->
+  <div class="g2 fade mb-32">
+    <div class="ib" style="border-top:4px solid var(--green)">
+      <h3 style="color:var(--green)">🍱 通仁市場 — お弁当カフェ体験</h3>
+      <p style="font-size:13px;color:var(--text2);margin-bottom:14px">景福宮駅2番出口から徒歩6分<br>営業：平日11:00〜16:00 / 土日11:00〜17:00</p>
+      <div style="background:linear-gradient(135deg,#f0fdf4,#ecfdf5);border:1.5px solid #86efac;border-radius:var(--r-lg);padding:16px;text-align:center;margin-bottom:14px">
+        <div style="font-size:32px;font-weight:900;color:var(--green)">10,000W</div>
+        <div style="font-size:13px;color:var(--text2)">コイン20枚＋弁当箱を購入して市場内でおかずと交換！</div>
+      </div>
+      <ul>
+        <li>おかず1品 = コイン2〜4枚（1,000〜2,000W相当）</li>
+        <li>元祖チョンハルモニ油トッポッキ — <strong>辛さ控えめで子供にも◎</strong></li>
+        <li>各自好きなおかずを選べて好き嫌いが多い家族にも最適</li>
+      </ul>
+    </div>
+    <div class="ib" style="border-top:4px solid var(--red)">
+      <h3 style="color:var(--red)">🌃 明洞屋台 — 夕方から300店以上が出現！</h3>
+      <p style="font-size:13px;color:var(--text2);margin-bottom:14px">平日16:00頃から出始め、17:30頃に本格スタート</p>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <div style="display:flex;justify-content:space-between;font-size:13px;padding:7px 0;border-bottom:1px solid #f4f1ed"><span>🥚 ケランパン（卵パン）</span><span style="color:var(--orange);font-weight:700">2,000W</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:13px;padding:7px 0;border-bottom:1px solid #f4f1ed"><span>🧀 チーズハットグ</span><span style="color:var(--orange);font-weight:700">4,000〜5,000W</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:13px;padding:7px 0;border-bottom:1px solid #f4f1ed"><span>🍟 トルネードポテト</span><span style="color:var(--orange);font-weight:700">3,000〜5,000W</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:13px;padding:7px 0;border-bottom:1px solid #f4f1ed"><span>🍗 タッカンジョン（甘辛唐揚げ）</span><span style="color:var(--orange);font-weight:700">7,000W</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:13px;padding:7px 0;border-bottom:1px solid #f4f1ed"><span>🍡 タンフル（フルーツ飴）</span><span style="color:var(--orange);font-weight:700">5,000W</span></div>
+        <div style="display:flex;justify-content:space-between;font-size:13px;padding:7px 0"><span>🦞 焼きロブスター</span><span style="color:var(--orange);font-weight:700">20,000W/匹</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- カフェ -->
+  <h3 class="fade" style="font-size:24px;font-weight:900;margin-bottom:20px">☕ 話題のカフェ＆スイーツ</h3>
+  <div class="g3 fade">
+    <div class="card">
+      <div class="img-wrap" style="height:160px">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&auto=format&fit=crop&q=80" alt="ロンドンベーグルミュージアム" onerror="showFallback(this,'linear-gradient(135deg,#c8956c,#a0522d)','🥯')">
+      </div>
+      <div style="padding:20px">
+        <div class="tag" style="background:#fff1f2;color:var(--red);margin-bottom:8px">⚠️ 最低2時間待ち</div>
+        <h3 style="font-size:16px;font-weight:800;margin-bottom:6px">ロンドンベーグルミュージアム</h3>
+        <p style="font-size:12px;color:var(--text2);line-height:1.65;margin-bottom:10px">安国店（8:00〜19:00）が人気。13時以降は当日入店困難。<strong style="color:var(--text)">12名には非現実的。</strong>→ 2〜3名で早朝訪問＆テイクアウトを全員で分けるのが現実的。</p>
+        <p style="font-size:11px;color:var(--text3)">CATCHTABLEアプリで月〜木9〜13時予約可</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="img-wrap" style="height:160px">
+        <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=600&auto=format&fit=crop&q=80" alt="ソルビン かき氷" loading="lazy" onerror="showFallback(this,'linear-gradient(135deg,#06b6d4,#a78bfa)','🍧')">
+      </div>
+      <div style="padding:20px">
+        <div class="tag" style="background:#eff6ff;color:var(--blue);margin-bottom:8px">明洞に複数店舗あり</div>
+        <h3 style="font-size:16px;font-weight:800;margin-bottom:6px">ソルビン（설빙）</h3>
+        <p style="font-size:12px;color:var(--text2);line-height:1.65;margin-bottom:10px"><span style="color:var(--blue);font-weight:700">6月はメロンソルビン（半玉丸ごと使用 17,000W〜）が旬！</span>インジョルミ（きな粉餅）ソルビン12,000〜13,000Wが定番。1個が2〜3人シェアサイズ。12名なら4〜5個。</p>
+        <p style="font-size:11px;color:var(--text3)">⏰ 10:30〜23:00</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="img-wrap" style="height:160px">
+        <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=600&auto=format&fit=crop&q=80" alt="トレンドカフェ 聖水・弘大" onerror="showFallback(this,'linear-gradient(135deg,#374151,#1f2937)','☕')">
+      </div>
+      <div style="padding:20px">
+        <div class="tag" style="background:#f0fdf4;color:var(--green);margin-bottom:8px">聖水・弘大エリア</div>
+        <h3 style="font-size:16px;font-weight:800;margin-bottom:6px">トレンドカフェ</h3>
+        <p style="font-size:12px;color:var(--text2);line-height:1.65">
+          <strong>聖水：</strong> Cafe Onion（工場リノベ）、BETON（塩パンの最高峰、毎日完売）<br>
+          <strong>弘大：</strong> Café Layered（古い洋館・スコーン）、Parole&Langue（タルト専門）
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 市場グルメ フォトストリップ -->
+  <div class="fade mb-32 mt-32">
+    <h3 style="font-size:20px;font-weight:800;margin-bottom:16px;display:flex;align-items:center;gap:8px">📸 食べ歩きスナップ</h3>
+    <div class="photo-strip">
+      <div class="photo-strip-item" style="width:240px;height:170px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Korean_rice_cake_%28tteokbokki%29.jpg/400px-Korean_rice_cake_%28tteokbokki%29.jpg" alt="トッポッキ" loading="lazy">
+        <div class="photo-strip-caption">🌶 トッポッキ</div>
+      </div>
+      <div class="photo-strip-item" style="width:240px;height:170px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Korean_pancake-Bindaetteok-02.jpg/400px-Korean_pancake-Bindaetteok-02.jpg" alt="ビンデトック" loading="lazy">
+        <div class="photo-strip-caption">🥞 緑豆チヂミ</div>
+      </div>
+      <div class="photo-strip-item" style="width:240px;height:170px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Hotteok_Korean_Food.jpg/400px-Hotteok_Korean_Food.jpg" alt="ホットク" loading="lazy">
+        <div class="photo-strip-caption">🥮 ホットク</div>
+      </div>
+      <div class="photo-strip-item" style="width:240px;height:170px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Ssiat-hotteok.jpg/400px-Ssiat-hotteok.jpg" alt="シアッホットク" loading="lazy">
+        <div class="photo-strip-caption">🌰 シアッホットク</div>
+      </div>
+      <div class="photo-strip-item" style="width:240px;height:170px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Dongdaemun_Shopping_Complex%2C_Seoul_2.jpg/400px-Dongdaemun_Shopping_Complex%2C_Seoul_2.jpg" alt="市場の屋台" loading="lazy">
+        <div class="photo-strip-caption">🏪 広蔵市場の活気</div>
+      </div>
+      <div class="photo-strip-item" style="width:240px;height:170px">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Bingsu_2.jpg/400px-Bingsu_2.jpg" alt="ビンス" loading="lazy">
+        <div class="photo-strip-caption">🍧 ビンス（かき氷）</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1日3市場プラン -->
+  <div class="fade mt-32">
+    <h3 style="font-size:22px;font-weight:900;margin-bottom:20px">🗺 1日で3市場を制覇するプラン</h3>
+    <div class="plan-box">
+      <div class="plan-step"><div class="step-num">1</div><div><div class="step-time">朝 8:00</div><div class="step-name">南大門市場 カルグクス横丁で朝食</div><div class="step-note">熱々の手打ち麺でスタート。早朝は空いていて快適。</div></div></div>
+      <div class="plan-step"><div class="step-num">2</div><div><div class="step-time">11:00</div><div class="step-name">通仁市場でお弁当カフェ体験</div><div class="step-note">景福宮観光と組み合わせ。子供も楽しい！コイン式でユニーク体験。</div></div></div>
+      <div class="plan-step"><div class="step-num">3</div><div><div class="step-time">15:00</div><div class="step-name">広蔵市場で食べ歩き</div><div class="step-note">ビンデトック・麻薬キンパ・ユッケを少量ずつシェア。3〜4名ずつに分かれて攻略。</div></div></div>
+      <div class="plan-step"><div class="step-num">4</div><div><div class="step-time">17:30</div><div class="step-name">明洞屋台でデザート&B級グルメ</div><div class="step-note">ケランパン・チーズハットグ・タンフルを食べ歩き！</div></div></div>
+      <div class="plan-step"><div class="step-num">5</div><div><div class="step-time">19:00〜</div><div class="step-name">ソルビンでかき氷フィニッシュ</div><div class="step-note">6月限定メロンソルビンで〆！</div></div></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     FAMILY INFO
+═══════════════════════════════════════════════ -->
+<div class="wave-divider"><svg viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 48h1440V16c-240 20-480-12-720 8S240 0 0 24v24z" fill="#faf8f5"/></svg></div>
+<div id="family" style="background:var(--bg-warm)">
+<div class="section sec-family">
+
+  <div class="sh fade">
+    <div class="sh-tag">👶 Family Info</div>
+    <h2 class="sh-title">乳幼児・シニアも<br>安心！家族情報</h2>
+    <p class="sh-desc">タイジュ（1歳）＆スズハ（0歳）連れ、サナエばあちゃんも無理なく楽しめる情報まとめ。</p>
+  </div>
+
+  <div class="g3 fade mb-24">
+    <div class="ib" style="border-top:4px solid var(--pink)">
+      <h3>👶 乳幼児連れの実用情報</h3>
+      <ul>
+        <li>明洞メインストリートは比較的平坦で<strong>ベビーカーOK</strong></li>
+        <li><strong>ロッテ百貨店本店</strong>（7F・9F）授乳室・おむつ替え・電子レンジ・調乳用お湯完備</li>
+        <li><strong>新世界百貨店</strong>ベビールームあり</li>
+        <li>韓国コンビニにはトイレがないため注意</li>
+        <li>辛くないメニュー：<strong>カルグクス / サムギョプサル / キンパ / 明洞餃子</strong></li>
+      </ul>
+    </div>
+    <div class="ib" style="border-top:4px solid var(--teal)">
+      <h3>👴👵 シニアに無理のないプラン例</h3>
+      <div class="plan-box" style="padding:16px">
+        <div class="plan-step" style="padding:8px 0"><div class="step-num" style="width:28px;height:28px;font-size:11px">午前</div><div><div class="step-name" style="font-size:13px">景福宮＋韓服体験</div><div class="step-note">敷地は基本平坦、スロープあり</div></div></div>
+        <div class="plan-step" style="padding:8px 0"><div class="step-num" style="width:28px;height:28px;font-size:11px">昼</div><div><div class="step-name" style="font-size:13px">三清洞の韓屋レストラン</div><div class="step-note">落ち着いた雰囲気でゆっくり</div></div></div>
+        <div class="plan-step" style="padding:8px 0"><div class="step-num" style="width:28px;height:28px;font-size:11px">午後</div><div><div class="step-name" style="font-size:13px">漢江遊覧船</div><div class="step-note">タクシーで移動。座ったまま景色を楽しめる</div></div></div>
+        <div class="plan-step" style="padding:8px 0"><div class="step-num" style="width:28px;height:28px;font-size:11px">夕方</div><div><div class="step-name" style="font-size:13px">ドラゴンヒルスパ</div><div class="step-note">ゆっくり温浴。足腰への負担最小</div></div></div>
+      </div>
+      <div class="tip warn mt-8" style="margin-bottom:0"><span class="tip-ico">⚠️</span><div><strong>北村韓屋村は急坂が多くシニアには負担大。</strong>三清洞のカフェエリアのみが安心。</div></div>
+    </div>
+    <div class="ib" style="border-top:4px solid var(--blue)">
+      <h3>🚗 12名の移動術</h3>
+      <ul>
+        <li>ソウル地下鉄は<strong>ほぼ全駅エレベーター完備</strong>。ホームと車両の段差もゼロ</li>
+        <li><strong>カカオタクシー3台に分乗</strong>（同時配車）がスムーズ</li>
+        <li>VELTRAやKlookで<strong>12名乗りジャンボタクシー</strong>の手配も可</li>
+        <li>空港↔ホテル：<strong>リムジンバス約70分</strong>（分乗必要）</li>
+      </ul>
+      <h3 class="mt-16">📱 必須アプリ</h3>
+      <ul>
+        <li><strong>Kakao Map / NAVER Map</strong> — 徒歩ナビ対応（Google Mapは非対応）</li>
+        <li><strong>カカオタクシー</strong> — 配車</li>
+        <li><strong>WOWPASS</strong> — 仁川空港で両替・チャージ</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 気候注意 -->
+  <div class="g2 fade">
+    <div class="tip warn" style="margin:0">
+      <span class="tip-ico">🌧️</span>
+      <div><strong>6月は梅雨シーズン（雨具必須）、気温25〜30℃。</strong><br>屋内アクティビティ（ロッテワールド・チムジルバン・料理体験）を多めに組み込んで、天候に左右されないプランを。</div>
+    </div>
+    <div class="tip danger" style="margin:0">
+      <span class="tip-ico">☀️</span>
+      <div><strong>UV指数7〜9（日本の真夏並み）。</strong><br>美容施術後はもちろん、普段も<strong>日焼け止めSPF50+必須</strong>。帽子・日傘も忘れずに。</div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ═══ FULL-WIDTH PHOTO BANNER ═══ -->
+<div class="parallax-banner" style="background-image:url('https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?w=1400&auto=format&fit=crop&q=80')">
+  <div style="position:absolute;inset:0;background:rgba(0,0,0,0.35)"></div>
+  <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff">
+    <div>
+      <div style="font-size:clamp(24px,5vw,44px);font-weight:900;text-shadow:0 3px 12px rgba(0,0,0,0.4);font-family:'Noto Serif JP',serif;line-height:1.2;margin-bottom:12px">ソウルが、待ってる。</div>
+      <div style="font-size:16px;opacity:0.9;text-shadow:0 2px 6px rgba(0,0,0,0.3)">2026年6月10日〜12日 ✈️ 12名の最高の思い出を作ろう</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="footer-box">
+    <span class="footer-emoji">✈️</span>
+    <h2 class="footer-title">何がしたい？<br>みんなに聞かせて！</h2>
+    <p class="footer-sub">グルメ / 美容 / ショッピング / 観光…<br>やりたいことを教えてくれたら、最高のDAY2プランを一緒に作ろう！</p>
+    <div class="footer-chips">
+      <span class="footer-chip">🍖 焼肉で決まり！</span>
+      <span class="footer-chip">💆 クリニック行きたい</span>
+      <span class="footer-chip">🛍 オリーブヤング制覇！</span>
+      <span class="footer-chip">🏯 景福宮&韓服</span>
+      <span class="footer-chip">♨️ チムジルバン</span>
+      <span class="footer-chip">🥬 キムチ作り体験</span>
+      <span class="footer-chip">🦀 カンジャンケジャン</span>
+      <span class="footer-chip">🍧 かき氷食べたい</span>
+    </div>
+    <div style="margin-bottom:16px;font-size:14px;opacity:0.85">
+      <strong>予約に役立つサイト：</strong><br>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:10px">
+        <a href="https://www.konest.com/" target="_blank" style="background:rgba(255,255,255,0.22);border:1.5px solid rgba(255,255,255,0.4);color:#fff;border-radius:100px;padding:7px 16px;font-size:12px;font-weight:600">コネスト</a>
+        <a href="https://www.kkday.com/ja/" target="_blank" style="background:rgba(255,255,255,0.22);border:1.5px solid rgba(255,255,255,0.4);color:#fff;border-radius:100px;padding:7px 16px;font-size:12px;font-weight:600">KKday</a>
+        <a href="https://www.klook.com/ja/" target="_blank" style="background:rgba(255,255,255,0.22);border:1.5px solid rgba(255,255,255,0.4);color:#fff;border-radius:100px;padding:7px 16px;font-size:12px;font-weight:600">Klook</a>
+        <a href="https://www.catchtable.co.kr/" target="_blank" style="background:rgba(255,255,255,0.22);border:1.5px solid rgba(255,255,255,0.4);color:#fff;border-radius:100px;padding:7px 16px;font-size:12px;font-weight:600">CatchTable</a>
+      </div>
+    </div>
+    <div class="footer-info">📍 Hotel PJ 明洞 / チェジュ航空 PNR: J7W3WV<br>為替レート目安：1万ウォン ≈ 約1,100円</div>
+  </div>
+</footer>
+
+<script>
+// NAV scroll function (renamed to avoid conflict with window.scrollTo)
+function gotoSection(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const nav = document.querySelector('.nav');
+  const navH = nav ? nav.offsetHeight + 16 : 80;
+  const top = el.getBoundingClientRect().top + window.pageYOffset - navH;
+  window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+}
+
+// Image error fallback
+function showFallback(img, gradient, emoji) {
+  const wrap = img.parentElement;
+  const alt = img.alt || '';
+  wrap.innerHTML = `<div class="img-fallback" style="background:${gradient}">${emoji}<span class="img-fallback-label">${alt}</span></div>`;
+}
+
+// Scroll animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) e.target.classList.add('in');
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.fade').forEach(el => observer.observe(el));
+
+// Nav active highlight on scroll
+const sections = ['gourmet','beauty','shopping','activities','markets','family'];
+const navBtns = document.querySelectorAll('.nav-btn');
+const navObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const idx = sections.indexOf(e.target.id);
+      if (idx >= 0) {
+        navBtns.forEach(b => b.classList.remove('active'));
+        navBtns[idx].classList.add('active');
+      }
+    }
+  });
+}, { threshold: 0.3 });
+sections.forEach(id => {
+  const el = document.getElementById(id);
+  if (el) navObs.observe(el);
+});
+</script>
+</body>
+</html>
